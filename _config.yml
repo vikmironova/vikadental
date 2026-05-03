@@ -1,0 +1,21 @@
+title: VikaDental
+description: Простые напоминания о здоровье зубов — для Казахстана и Центральной Азии
+url: ""
+baseurl: ""
+lang: ru
+
+markdown: kramdown
+highlighter: rouge
+
+permalink: pretty
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/
+  - .bundle/
+  - node_modules/
+
+sass:
+  style: compressed

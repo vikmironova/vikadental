@@ -1,0 +1,201 @@
+---
+layout: default
+title: "VikaDental — напоминания о здоровье зубов"
+description: "Простые напоминания о гигиене зубов для жителей Казахстана и Центральной Азии. Скачайте календарь и заботьтесь о зубах без лишних усилий."
+---
+
+<section class="hero">
+  <div class="container">
+    <p class="kicker" data-i18n="hero_kicker">Для Казахстана и Центральной Азии</p>
+    <h1 data-i18n="hero_title">Здоровая улыбка начинается с привычки</h1>
+    <p class="lede" data-i18n="hero_lede">
+      Простые напоминания об уходе за зубами. Скачайте календарь — и ваше устройство само не даст забыть о чистке зубов, замене щётки и визите к стоматологу.
+    </p>
+    <div class="hero-cta">
+      <a href="#reminders" class="btn btn-primary" data-i18n="hero_cta">Создать напоминания</a>
+      <a href="#tips" class="btn btn-ghost" data-i18n="hero_secondary">Полезные советы</a>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container narrow">
+    <h2 data-i18n="why_title">Почему это важно именно у нас</h2>
+    <p data-i18n="why_body">
+      Чай с молоком и без, сладкий чак-чак и баурсаки, бешбармак и плов с богатым мясным бульоном — всё это часть нашей жизни, но всё это испытывает зубы на прочность. Во многих регионах Центральной Азии вода содержит мало фтора, а доступ к стоматологии бывает ограничен. Регулярная гигиена и простые привычки решают большую часть проблем — нужно только не забывать.
+    </p>
+  </div>
+</section>
+
+<section id="reminders" class="reminders">
+  <div class="container">
+    <header class="section-head">
+      <h2 data-i18n="rem_title">Соберите свой календарь напоминаний</h2>
+      <p class="muted" data-i18n="rem_sub">
+        Отметьте, какие напоминания вам нужны, выберите удобное время — и скачайте файл. Импортируйте его в Google Календарь, Apple Календарь, Outlook или Яндекс Календарь, и уведомления будут приходить автоматически.
+      </p>
+    </header>
+
+    <form id="reminder-form" class="card form-card" novalidate>
+      <fieldset class="reminder-list">
+        <legend class="visually-hidden" data-i18n="rem_legend">Напоминания</legend>
+
+        <label class="reminder-row">
+          <input type="checkbox" name="brushAm" checked>
+          <span class="reminder-info">
+            <span class="reminder-name" data-i18n="rem_brush_am">Чистка зубов — утром</span>
+            <span class="reminder-meta" data-i18n="rem_brush_am_meta">Каждый день, минимум 2 минуты</span>
+          </span>
+          <input type="time" name="brushAmTime" value="08:00" aria-label="Время утренней чистки">
+        </label>
+
+        <label class="reminder-row">
+          <input type="checkbox" name="brushPm" checked>
+          <span class="reminder-info">
+            <span class="reminder-name" data-i18n="rem_brush_pm">Чистка зубов — вечером</span>
+            <span class="reminder-meta" data-i18n="rem_brush_pm_meta">Перед сном, после последнего приёма пищи</span>
+          </span>
+          <input type="time" name="brushPmTime" value="21:30" aria-label="Время вечерней чистки">
+        </label>
+
+        <label class="reminder-row">
+          <input type="checkbox" name="floss" checked>
+          <span class="reminder-info">
+            <span class="reminder-name" data-i18n="rem_floss">Зубная нить</span>
+            <span class="reminder-meta" data-i18n="rem_floss_meta">Один раз в день — особенно после мясных блюд</span>
+          </span>
+          <input type="time" name="flossTime" value="22:00" aria-label="Время использования нити">
+        </label>
+
+        <label class="reminder-row">
+          <input type="checkbox" name="brushReplace" checked>
+          <span class="reminder-info">
+            <span class="reminder-name" data-i18n="rem_replace">Замена зубной щётки</span>
+            <span class="reminder-meta" data-i18n="rem_replace_meta">Каждые 3 месяца или раньше, если щетина расходится</span>
+          </span>
+          <span class="reminder-fixed" data-i18n="rem_every_3m">раз в 3 месяца</span>
+        </label>
+
+        <label class="reminder-row">
+          <input type="checkbox" name="checkup" checked>
+          <span class="reminder-info">
+            <span class="reminder-name" data-i18n="rem_checkup">Осмотр у стоматолога</span>
+            <span class="reminder-meta" data-i18n="rem_checkup_meta">Профилактика стоит дешевле лечения. Раз в полгода — даже если ничего не беспокоит.</span>
+          </span>
+          <span class="reminder-fixed" data-i18n="rem_every_6m">раз в 6 месяцев</span>
+        </label>
+      </fieldset>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary btn-lg" data-i18n="rem_download">Скачать календарь напоминаний</button>
+        <p class="form-note muted small" data-i18n="rem_privacy">Все настройки рассчитываются в вашем браузере. Мы ничего не сохраняем и не отправляем.</p>
+      </div>
+    </form>
+
+    <details class="howto">
+      <summary data-i18n="howto_title">Как импортировать файл в календарь</summary>
+      <ul class="howto-list">
+        <li><strong>Google Календарь:</strong> <span data-i18n="howto_google">Настройки → Импорт и экспорт → выберите файл .ics → Импорт.</span></li>
+        <li><strong>Apple Календарь (iPhone / Mac):</strong> <span data-i18n="howto_apple">Откройте файл .ics — система сама предложит добавить события.</span></li>
+        <li><strong>Outlook:</strong> <span data-i18n="howto_outlook">Файл → Открыть и экспортировать → Импорт/Экспорт → файл .ics.</span></li>
+        <li><strong>Яндекс Календарь:</strong> <span data-i18n="howto_yandex">Настройки → Импорт календаря → выберите файл .ics.</span></li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section id="tips" class="tips">
+  <div class="container">
+    <header class="section-head">
+      <h2 data-i18n="tips_title">Советы под нашу кухню и климат</h2>
+      <p class="muted" data-i18n="tips_sub">Маленькие привычки, которые сильно помогают зубам.</p>
+    </header>
+
+    <div class="tip-grid">
+      <article class="tip">
+        <h3 data-i18n="tip_chai_title">Чай — наш ритуал</h3>
+        <p data-i18n="tip_chai_body">Чёрный чай оставляет налёт и со временем темнит эмаль. После чашки прополощите рот водой. Чистите зубы не сразу, а через 30 минут — эмаль за это время восстановится.</p>
+      </article>
+
+      <article class="tip">
+        <h3 data-i18n="tip_sweets_title">Сладкое: чак-чак, баурсаки, халва</h3>
+        <p data-i18n="tip_sweets_body">Липкие сладости задерживаются между зубами и кормят бактерии часами. После сладкого — стакан воды, а вечером обязательно зубная нить.</p>
+      </article>
+
+      <article class="tip">
+        <h3 data-i18n="tip_meat_title">Мясные блюда</h3>
+        <p data-i18n="tip_meat_body">Бешбармак, плов, куырдак — волокна мяса любят застревать. Зубная нить здесь работает лучше любой зубочистки и не травмирует дёсны.</p>
+      </article>
+
+      <article class="tip">
+        <h3 data-i18n="tip_fluoride_title">Вода и фтор</h3>
+        <p data-i18n="tip_fluoride_body">Во многих регионах вода содержит мало фтора. Выбирайте пасту с фтором (1450 ppm для взрослых), а детям — соответствующую возрасту.</p>
+      </article>
+
+      <article class="tip">
+        <h3 data-i18n="tip_nasvai_title">Насвай и табак</h3>
+        <p data-i18n="tip_nasvai_body">Насвай разрушает дёсны и слизистую, повышает риск рака рта. Курение ускоряет потерю зубов. Отказ — самый сильный шаг для здоровья улыбки.</p>
+      </article>
+
+      <article class="tip">
+        <h3 data-i18n="tip_kids_title">Дети</h3>
+        <p data-i18n="tip_kids_body">Молочные зубы тоже важно лечить — они держат место для постоянных. Первый визит к стоматологу — около 1 года, дальше — раз в полгода.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="email" class="email-signup">
+  <div class="container narrow">
+    <header class="section-head">
+      <h2 data-i18n="email_title">Хотите советы и на почту?</h2>
+      <p class="muted" data-i18n="email_sub">
+        Раз в месяц — короткое письмо с полезным советом по уходу за зубами. Без рекламы, отписаться можно в один клик.
+      </p>
+    </header>
+
+    <form class="card email-form" action="https://formspree.io/f/REPLACE_ME" method="POST">
+      <label for="email-input" class="visually-hidden" data-i18n="email_label">Email</label>
+      <input
+        id="email-input"
+        type="email"
+        name="email"
+        required
+        placeholder="ваш@email.kz"
+        data-i18n-attr="placeholder:email_placeholder"
+      >
+      <input type="hidden" name="_subject" value="VikaDental — новая подписка">
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+      <button type="submit" class="btn btn-primary" data-i18n="email_submit">Подписаться</button>
+    </form>
+    <p class="muted small text-center" data-i18n="email_note">
+      Подпишитесь, только если вам действительно полезно. Никакого спама.
+    </p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="container narrow">
+    <h2 data-i18n="faq_title">Частые вопросы</h2>
+
+    <details class="faq-item">
+      <summary data-i18n="faq_q1">Это бесплатно?</summary>
+      <p data-i18n="faq_a1">Да, полностью. Сайт не зарабатывает на пользователях.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary data-i18n="faq_q2">Где хранятся мои данные?</summary>
+      <p data-i18n="faq_a2">Нигде. Календарь создаётся прямо в вашем браузере и сразу скачивается. Email отправляется только если вы сами подписались на рассылку.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary data-i18n="faq_q3">Заменит ли это поход к стоматологу?</summary>
+      <p data-i18n="faq_a3">Нет. Это образовательный ресурс. Любую боль, чувствительность, кровоточивость дёсен лучше показать врачу — и чем раньше, тем дешевле и проще.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary data-i18n="faq_q4">Можно ли пользоваться без интернета?</summary>
+      <p data-i18n="faq_a4">После того как файл скачан — да. Календарь на телефоне покажет уведомления и без сети.</p>
+    </details>
+  </div>
+</section>

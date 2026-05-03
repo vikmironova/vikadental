@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta name="theme-color" content="#2BA890">
+
+  <title>{{ page.title | default: site.title }}</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%AA%A5%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+
+  <meta property="og:title" content="{{ site.title }}">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:type" content="website">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="VikaDental">
+        <span class="brand-mark" aria-hidden="true">●</span>
+        <span class="brand-name">VikaDental</span>
+      </a>
+      <nav class="lang-switch" aria-label="Language">
+        <button type="button" data-lang="ru" class="lang-btn is-active" aria-pressed="true">RU</button>
+        <button type="button" data-lang="kk" class="lang-btn" aria-pressed="false">ҚАЗ</button>
+        <button type="button" data-lang="en" class="lang-btn" aria-pressed="false">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="muted small" data-i18n="footer_made">Сделано с заботой для Казахстана и Центральной Азии.</p>
+      <p class="muted small" data-i18n="footer_disclaimer">Это образовательный ресурс, а не медицинская консультация. По вопросам здоровья обратитесь к стоматологу.</p>
+    </div>
+  </footer>
+
+  <script src="{{ '/assets/js/app.js' | relative_url }}"></script>
+</body>
+</html>
